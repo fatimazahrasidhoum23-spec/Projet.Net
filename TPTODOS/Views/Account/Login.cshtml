@@ -1,0 +1,50 @@
+﻿@{
+    ViewData["Title"] = "Connexion";
+}
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-5">
+            <div class="card shadow">
+                <div class="card-header bg-primary text-white text-center">
+                    <h3>🔐 Connexion</h3>
+                </div>
+                <div class="card-body p-4">
+                    <!-- Message d'erreur -->
+                    @if (ViewBag.Error != null)
+                    {
+                        <div class="alert alert-danger alert-dismissible fade show" role="alert">
+                            <strong>❌ Erreur !</strong> @ViewBag.Error
+                            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                        </div>
+                    }
+
+                    <!-- Formulaire de connexion -->
+                    <form method="post" asp-action="Login">
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">
+                                <i class="bi bi-person"></i> Nom d'utilisateur
+                            </label>
+                            <input type="text" name="username" class="form-control"
+                                   placeholder="Entrez votre nom d'utilisateur" required />
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">
+                                <i class="bi bi-lock"></i> Mot de passe
+                            </label>
+                            <input type="password" name="password" class="form-control"
+                                   placeholder="Entrez votre mot de passe" required />
+                        </div>
+
+                        <button type="submit" class="btn btn-primary w-100 py-2">
+                            <i class="bi bi-box-arrow-in-right"></i> Se connecter
+                        </button>
+                    </form>
+
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

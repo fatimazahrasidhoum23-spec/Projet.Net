@@ -1,0 +1,55 @@
+﻿@model TPTODOS.Models.Todo
+
+@{
+    ViewData["Title"] = "Supprimer un TODO";
+}
+
+<div class="container mt-4">
+    <h1 class="text-danger">Supprimer un TODO</h1>
+
+   
+    <div class="alert alert-warning">
+        ⚠️ <strong>Attention !</strong> Êtes-vous sûr de vouloir supprimer ce TODO ?
+    </div>
+
+   
+    <div class="card">
+        <div class="card-header bg-danger text-white">
+            <h5>Détails du TODO à supprimer</h5>
+        </div>
+        <div class="card-body">
+            <table class="table">
+                <tr>
+                    <th>ID</th>
+                    <td>@Model.Id</td>
+                </tr>
+                <tr>
+                    <th>Libellé</th>
+                    <td>@Model.Libelle</td>
+                </tr>
+                <tr>
+                    <th>Description</th>
+                    <td>@Model.Description</td>
+                </tr>
+                <tr>
+                    <th>Date Limite</th>
+                    <td>@Model.DateLimite.ToString("dd/MM/yyyy")</td>
+                </tr>
+                <tr>
+                    <th>État</th>
+                    <td>@Model.State</td>
+                </tr>
+            </table>
+
+            <!-- Formulaire de confirmation -->
+            <form asp-action="Delete" method="post">
+                <button type="submit" class="btn btn-danger">
+                    Confirmer la suppression
+                </button>
+                <a asp-action="Index" class="btn btn-secondary">
+                    Annuler
+                </a>
+            </form>
+        </div>
+    </div>
+</div>

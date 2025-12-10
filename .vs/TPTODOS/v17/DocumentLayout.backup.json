@@ -1,0 +1,243 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\xyz\\source\\repos\\TPTODOS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{79C6CC2F-2A84-4413-9A59-E9AFCFF44D54}|TPTODOS\\TPTODOS.csproj|c:\\users\\xyz\\source\\repos\\tptodos\\tptodos\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79C6CC2F-2A84-4413-9A59-E9AFCFF44D54}|TPTODOS\\TPTODOS.csproj|solutionrelative:tptodos\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79C6CC2F-2A84-4413-9A59-E9AFCFF44D54}|TPTODOS\\TPTODOS.csproj|c:\\users\\xyz\\source\\repos\\tptodos\\tptodos\\enums\\state.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79C6CC2F-2A84-4413-9A59-E9AFCFF44D54}|TPTODOS\\TPTODOS.csproj|solutionrelative:tptodos\\enums\\state.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79C6CC2F-2A84-4413-9A59-E9AFCFF44D54}|TPTODOS\\TPTODOS.csproj|c:\\users\\xyz\\source\\repos\\tptodos\\tptodos\\filters\\authenticationfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79C6CC2F-2A84-4413-9A59-E9AFCFF44D54}|TPTODOS\\TPTODOS.csproj|solutionrelative:tptodos\\filters\\authenticationfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79C6CC2F-2A84-4413-9A59-E9AFCFF44D54}|TPTODOS\\TPTODOS.csproj|c:\\users\\xyz\\source\\repos\\tptodos\\tptodos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79C6CC2F-2A84-4413-9A59-E9AFCFF44D54}|TPTODOS\\TPTODOS.csproj|solutionrelative:tptodos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79C6CC2F-2A84-4413-9A59-E9AFCFF44D54}|TPTODOS\\TPTODOS.csproj|c:\\users\\xyz\\source\\repos\\tptodos\\tptodos\\viewmodels\\todoaddvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79C6CC2F-2A84-4413-9A59-E9AFCFF44D54}|TPTODOS\\TPTODOS.csproj|solutionrelative:tptodos\\viewmodels\\todoaddvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79C6CC2F-2A84-4413-9A59-E9AFCFF44D54}|TPTODOS\\TPTODOS.csproj|c:\\users\\xyz\\source\\repos\\tptodos\\tptodos\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{79C6CC2F-2A84-4413-9A59-E9AFCFF44D54}|TPTODOS\\TPTODOS.csproj|solutionrelative:tptodos\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79C6CC2F-2A84-4413-9A59-E9AFCFF44D54}|TPTODOS\\TPTODOS.csproj|c:\\users\\xyz\\source\\repos\\tptodos\\tptodos\\logs.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{79C6CC2F-2A84-4413-9A59-E9AFCFF44D54}|TPTODOS\\TPTODOS.csproj|solutionrelative:tptodos\\logs.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79C6CC2F-2A84-4413-9A59-E9AFCFF44D54}|TPTODOS\\TPTODOS.csproj|c:\\users\\xyz\\source\\repos\\tptodos\\tptodos\\filters\\loggingfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79C6CC2F-2A84-4413-9A59-E9AFCFF44D54}|TPTODOS\\TPTODOS.csproj|solutionrelative:tptodos\\filters\\loggingfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79C6CC2F-2A84-4413-9A59-E9AFCFF44D54}|TPTODOS\\TPTODOS.csproj|c:\\users\\xyz\\source\\repos\\tptodos\\tptodos\\views\\todos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{79C6CC2F-2A84-4413-9A59-E9AFCFF44D54}|TPTODOS\\TPTODOS.csproj|solutionrelative:tptodos\\views\\todos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79C6CC2F-2A84-4413-9A59-E9AFCFF44D54}|TPTODOS\\TPTODOS.csproj|c:\\users\\xyz\\source\\repos\\tptodos\\tptodos\\controllers\\todoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79C6CC2F-2A84-4413-9A59-E9AFCFF44D54}|TPTODOS\\TPTODOS.csproj|solutionrelative:tptodos\\controllers\\todoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79C6CC2F-2A84-4413-9A59-E9AFCFF44D54}|TPTODOS\\TPTODOS.csproj|c:\\users\\xyz\\source\\repos\\tptodos\\tptodos\\filters\\themefilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79C6CC2F-2A84-4413-9A59-E9AFCFF44D54}|TPTODOS\\TPTODOS.csproj|solutionrelative:tptodos\\filters\\themefilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79C6CC2F-2A84-4413-9A59-E9AFCFF44D54}|TPTODOS\\TPTODOS.csproj|c:\\users\\xyz\\source\\repos\\tptodos\\tptodos\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{79C6CC2F-2A84-4413-9A59-E9AFCFF44D54}|TPTODOS\\TPTODOS.csproj|solutionrelative:tptodos\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79C6CC2F-2A84-4413-9A59-E9AFCFF44D54}|TPTODOS\\TPTODOS.csproj|c:\\users\\xyz\\source\\repos\\tptodos\\tptodos\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{79C6CC2F-2A84-4413-9A59-E9AFCFF44D54}|TPTODOS\\TPTODOS.csproj|solutionrelative:tptodos\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\xyz\\source\\repos\\TPTODOS\\TPTODOS\\Program.cs",
+              "RelativeDocumentMoniker": "TPTODOS\\Program.cs",
+              "ToolTip": "C:\\Users\\xyz\\source\\repos\\TPTODOS\\TPTODOS\\Program.cs",
+              "RelativeToolTip": "TPTODOS\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T19:30:12.249Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LoggingFilter.cs",
+              "DocumentMoniker": "C:\\Users\\xyz\\source\\repos\\TPTODOS\\TPTODOS\\Filters\\LoggingFilter.cs",
+              "RelativeDocumentMoniker": "TPTODOS\\Filters\\LoggingFilter.cs",
+              "ToolTip": "C:\\Users\\xyz\\source\\repos\\TPTODOS\\TPTODOS\\Filters\\LoggingFilter.cs",
+              "RelativeToolTip": "TPTODOS\\Filters\\LoggingFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T19:45:15.345Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "state.cs",
+              "DocumentMoniker": "C:\\Users\\xyz\\source\\repos\\TPTODOS\\TPTODOS\\Enums\\state.cs",
+              "RelativeDocumentMoniker": "TPTODOS\\Enums\\state.cs",
+              "ToolTip": "C:\\Users\\xyz\\source\\repos\\TPTODOS\\TPTODOS\\Enums\\state.cs*",
+              "RelativeToolTip": "TPTODOS\\Enums\\state.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T22:50:40.396Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TodoaddVM.cs",
+              "DocumentMoniker": "C:\\Users\\xyz\\source\\repos\\TPTODOS\\TPTODOS\\ViewModels\\TodoaddVM.cs",
+              "RelativeDocumentMoniker": "TPTODOS\\ViewModels\\TodoaddVM.cs",
+              "ToolTip": "C:\\Users\\xyz\\source\\repos\\TPTODOS\\TPTODOS\\ViewModels\\TodoaddVM.cs",
+              "RelativeToolTip": "TPTODOS\\ViewModels\\TodoaddVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T22:50:24.711Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "logs.txt",
+              "DocumentMoniker": "C:\\Users\\xyz\\source\\repos\\TPTODOS\\TPTODOS\\logs.txt",
+              "RelativeDocumentMoniker": "TPTODOS\\logs.txt",
+              "ToolTip": "C:\\Users\\xyz\\source\\repos\\TPTODOS\\TPTODOS\\logs.txt",
+              "RelativeToolTip": "TPTODOS\\logs.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-12-07T22:44:55.119Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\xyz\\source\\repos\\TPTODOS\\TPTODOS\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "TPTODOS\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\xyz\\source\\repos\\TPTODOS\\TPTODOS\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "TPTODOS\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-07T19:59:02.775Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ThemeFilter.cs",
+              "DocumentMoniker": "C:\\Users\\xyz\\source\\repos\\TPTODOS\\TPTODOS\\Filters\\ThemeFilter.cs",
+              "RelativeDocumentMoniker": "TPTODOS\\Filters\\ThemeFilter.cs",
+              "ToolTip": "C:\\Users\\xyz\\source\\repos\\TPTODOS\\TPTODOS\\Filters\\ThemeFilter.cs",
+              "RelativeToolTip": "TPTODOS\\Filters\\ThemeFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T19:33:46.204Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\xyz\\source\\repos\\TPTODOS\\TPTODOS\\Views\\Todos\\Index.cshtml",
+              "RelativeDocumentMoniker": "TPTODOS\\Views\\Todos\\Index.cshtml",
+              "ToolTip": "C:\\Users\\xyz\\source\\repos\\TPTODOS\\TPTODOS\\Views\\Todos\\Index.cshtml",
+              "RelativeToolTip": "TPTODOS\\Views\\Todos\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-07T19:31:23.861Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\xyz\\source\\repos\\TPTODOS\\TPTODOS\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "TPTODOS\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\xyz\\source\\repos\\TPTODOS\\TPTODOS\\Controllers\\AccountController.cs*",
+              "RelativeToolTip": "TPTODOS\\Controllers\\AccountController.cs*",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T19:28:26.397Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AuthenticationFilter.cs",
+              "DocumentMoniker": "C:\\Users\\xyz\\source\\repos\\TPTODOS\\TPTODOS\\Filters\\AuthenticationFilter.cs",
+              "RelativeDocumentMoniker": "TPTODOS\\Filters\\AuthenticationFilter.cs",
+              "ToolTip": "C:\\Users\\xyz\\source\\repos\\TPTODOS\\TPTODOS\\Filters\\AuthenticationFilter.cs",
+              "RelativeToolTip": "TPTODOS\\Filters\\AuthenticationFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T19:10:31.246Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TodosController.cs",
+              "DocumentMoniker": "C:\\Users\\xyz\\source\\repos\\TPTODOS\\TPTODOS\\Controllers\\TodosController.cs",
+              "RelativeDocumentMoniker": "TPTODOS\\Controllers\\TodosController.cs",
+              "ToolTip": "C:\\Users\\xyz\\source\\repos\\TPTODOS\\TPTODOS\\Controllers\\TodosController.cs",
+              "RelativeToolTip": "TPTODOS\\Controllers\\TodosController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T19:01:17.599Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\xyz\\source\\repos\\TPTODOS\\TPTODOS\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "TPTODOS\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\xyz\\source\\repos\\TPTODOS\\TPTODOS\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "TPTODOS\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAAAAwAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-07T16:32:46.911Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\xyz\\source\\repos\\TPTODOS\\TPTODOS\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "TPTODOS\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\xyz\\source\\repos\\TPTODOS\\TPTODOS\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "TPTODOS\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-07T16:19:52.08Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

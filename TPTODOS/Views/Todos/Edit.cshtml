@@ -1,0 +1,60 @@
+﻿@model TPTODOS.ViewModels.TodoEditVM
+
+@{
+    ViewData["Title"] = "Modifier un TODO";
+}
+
+<div class="container mt-4">
+    <h1>Modifier un TODO</h1>
+
+    <div class="row">
+        <div class="col-md-6">
+            <form asp-action="Edit" asp-route-id="@Model.Id" method="post">
+                <div asp-validation-summary="ModelOnly" class="alert alert-danger"></div>
+
+               
+                <input asp-for="Id" type="hidden" />
+
+                <div class="mb-3">
+                    <label asp-for="Libelle" class="form-label">Libellé</label>
+                    <input asp-for="Libelle" class="form-control" />
+                    <span asp-validation-for="Libelle" class="text-danger"></span>
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="Description" class="form-label">Description</label>
+                    <textarea asp-for="Description" class="form-control" rows="4"></textarea>
+                    <span asp-validation-for="Description" class="text-danger"></span>
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="DateLimite" class="form-label">Date Limite</label>
+                    <input asp-for="DateLimite" type="date" class="form-control" />
+                    <span asp-validation-for="DateLimite" class="text-danger"></span>
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="state" class="form-label">État</label>
+                    <select asp-for="state" class="form-select" asp-items="Html.GetEnumSelectList<TPTODOS.Enums.state>()">
+                    </select>
+                    <span asp-validation-for="state" class="text-danger"></span>
+                </div>
+
+                <div class="d-flex gap-2">
+                    <button type="submit" class="btn btn-primary">
+                        <i class="bi bi-save"></i> Enregistrer
+                    </button>
+                    <a asp-action="Index" class="btn btn-secondary">
+                        <i class="bi bi-arrow-left"></i> Retour à la liste
+                    </a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}
